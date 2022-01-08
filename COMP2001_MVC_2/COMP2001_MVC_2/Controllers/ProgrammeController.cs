@@ -26,6 +26,7 @@ namespace COMP2001_MVC_2.Controllers
             };
 
         }
+
         [Route("{code}")]
         [HttpPut]
         public async Task<IActionResult> Update(string code, Programme programme)
@@ -35,14 +36,55 @@ namespace COMP2001_MVC_2.Controllers
 
             return NoContent();
         }
+
         [Route("{code}")]
         [HttpDelete]
-        public async Task<IActionResult> Delete(string code, Programme programme)
+        public async Task<IActionResult> Delete(string code)
         {
 
-            await Data.Repository.DeleteProgramme(code, programme);
+            await Data.Repository.DeleteProgramme(code);
 
             return NoContent();
+        }
+
+        [HttpGet]
+        public async Task<ActionResult<IEnumerable<Programme>>> Get()
+        {
+
+            try
+            {
+                var programmesList = await Data.Repository.GetProgrammes();
+                return Ok(programmesList);
+            }
+            catch (Exception)
+            {
+                return StatusCode(418);
+            }
+        }
+
+        [Route("{code}")]
+        [HttpGet]
+        public async Task<ActionResult<Programme>> GetProgramme(string code)
+        {
+
+            try
+            {
+                var programmes = await Data.Repository.GetProgramme(code);
+                if (programmes == null)
+                {
+
+                    return NotFound();
+
+                } else { 
+
+                    return Ok(programmes);  
+                
+                }
+            }
+            catch (Exception)
+            {
+                return StatusCode(418);
+            }
         }
 
     }

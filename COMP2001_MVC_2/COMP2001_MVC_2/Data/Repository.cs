@@ -55,7 +55,7 @@ namespace COMP2001_MVC_2.Data
 
         }
 
-        public static async Task DeleteProgramme(string code, Programme programme)
+        public static async Task DeleteProgramme(string code)
         {
             try
             {
@@ -73,6 +73,46 @@ namespace COMP2001_MVC_2.Data
             }
 
         }
+        public static async Task<IEnumerable<Programme>> GetProgrammes()
+        {
+            try
+            {
+                var context = new COMP2001_HJenkinsContext();
 
+                using (context)
+                {
+                    var allProgrammes = await context.Programmes.ToArrayAsync();
+                    return allProgrammes;
+                }
+
+            }
+            catch (Exception e)
+            {
+                Console.WriteLine("{0} Exception caught.", e);
+                return null;
+            }
+
+        }
+
+        public static async Task<Programme> GetProgramme(string code)
+        {
+            try
+            {
+                var context = new COMP2001_HJenkinsContext();
+
+                using (context)
+                {
+                    var programme = await context.Programmes.SingleAsync(b => b.ProgrammeCode == code);
+                    return programme;
+                }
+
+            }
+            catch (Exception e)
+            {
+                Console.WriteLine("{0} Exception caught.", e);
+                return null;
+            }
+
+        }
     }
 }

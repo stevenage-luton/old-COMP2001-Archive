@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>D:\BFG\Minecraft</_PublishTargetUrl>
+    <History>True|2022-01-14T18:47:26.4293171Z;True|2022-01-14T18:42:22.1872978+00:00;True|2022-01-14T18:40:19.3230971+00:00;True|2022-01-14T18:36:37.6054398+00:00;True|2022-01-14T18:05:26.6735471+00:00;True|2022-01-14T17:40:49.6628782+00:00;True|2022-01-14T17:39:59.2397462+00:00;True|2022-01-14T17:33:24.3806598+00:00;True|2022-01-14T17:10:47.7100689+00:00;True|2022-01-14T17:08:55.3054182+00:00;</History>
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="CoolDatabase">
+      <Value>Data Source=socem1.uopnet.plymouth.ac.uk%3bInitial Catalog=COMP2001_HJenkins%3bPersist Security Info=True%3bUser ID=HJenkins%3bPassword=FiuR393%2a</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+  <ItemGroup>
+    <EFMigrations Include="COMP2001_MVC_2.COMP2001_HJenkinsContext">
+      <Value>Data Source=socem1.uopnet.plymouth.ac.uk%3bInitial Catalog=COMP2001_HJenkins%3bPersist Security Info=True%3bUser ID=HJenkins%3bPassword=FiuR393%2a</Value>
+    </EFMigrations>
+  </ItemGroup>
+</Project>

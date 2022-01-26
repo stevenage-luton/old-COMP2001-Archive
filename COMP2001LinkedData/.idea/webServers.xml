@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="5ca6e414-b340-454e-ac8d-2acb15ab11a8" name="LocalAMMPS" url="http://localhost/COMP2001LinkedData">
+        <fileTransfer mountedRoot="C:\Program Files\Ampps\www\COMP2001LinkedData" accessType="MOUNT" port="0" />
+      </webServer>
+    </option>
+  </component>
+</project>

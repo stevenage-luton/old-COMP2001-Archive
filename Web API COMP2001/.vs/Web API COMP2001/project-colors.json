@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "f999aa67-77fb-4099-9338-c8f319f70bfa": {
+      "ProjectGuid": "f999aa67-77fb-4099-9338-c8f319f70bfa",
+      "DisplayName": "Web API COMP2001",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}

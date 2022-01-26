@@ -2098,11 +2098,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Huw\\source\\repos\\Web API COMP2001\\Web API COMP2001\\Web API COMP2001.csproj",
+      "projectUniqueName": "D:\\Users\\Huw\\Documents\\GitHub\\comp2001_assignment-stevenage-luton\\Web API COMP2001\\Web API COMP2001\\Web API COMP2001.csproj",
       "projectName": "Web API COMP2001",
-      "projectPath": "C:\\Users\\Huw\\source\\repos\\Web API COMP2001\\Web API COMP2001\\Web API COMP2001.csproj",
+      "projectPath": "D:\\Users\\Huw\\Documents\\GitHub\\comp2001_assignment-stevenage-luton\\Web API COMP2001\\Web API COMP2001\\Web API COMP2001.csproj",
       "packagesPath": "C:\\Users\\Huw\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Huw\\source\\repos\\Web API COMP2001\\Web API COMP2001\\obj\\",
+      "outputPath": "D:\\Users\\Huw\\Documents\\GitHub\\comp2001_assignment-stevenage-luton\\Web API COMP2001\\Web API COMP2001\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Huw\\AppData\\Roaming\\NuGet\\NuGet.Config",

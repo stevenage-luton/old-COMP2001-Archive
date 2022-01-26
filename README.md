@@ -1,4 +1,4 @@
-# COMP2001_template
+# COMP2001 Assignment Huw
 This is my (Huw)'s repository for both my Web API and Linked Data Application for COMP2001.
 
 ## Part 1

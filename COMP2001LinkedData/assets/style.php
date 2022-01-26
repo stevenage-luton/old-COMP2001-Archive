@@ -33,6 +33,7 @@ background-color: <?=$background_color?>;
 table {
 margin-left: auto;
 margin-right: auto;
+padding-bottom: 1%;
 }
 
 th {
@@ -95,16 +96,27 @@ text-align: center;
 }
 
 img{
-height: 50%;
-width: 100%;
-top: 0%;
-left: 0%;
+position: absolute;
+top: 0;
+left: 0;
+bottom: 0;
+right: 0;
 object-fit: cover;
 object-position: 50% 100%;
+width: 100%; /* to keep proportions */
+height: 100%; /* to keep proportions */
+margin: auto auto 0; /* position to bottom and center */
+}
+
+.image_container{
+position: relative;
+width: 100%;
+height: 100%;
 }
 
 .text_container {
 padding: 10px 50px;
+padding-bottom: 20px;
 font-family: <?=$font_family?>;
 text-align: justify;
 text-justify: inter-word;

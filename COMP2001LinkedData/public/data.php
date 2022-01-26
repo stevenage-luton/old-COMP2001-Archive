@@ -12,10 +12,6 @@ if(!isset($db)) {
 ?>
 <head>
     <link rel="stylesheet" href="../assets/style.php"/>
-    <!-- Make sure you put this AFTER Leaflet's CSS -->
-    <script src="https://unpkg.com/leaflet@1.3.4/dist/leaflet.js"
-            integrity="sha512-nMMmRyTVoLYqjP9hrbed9S+FzjZHW5gY1TWCHA5ckwXZBadntCNs8kEqAWdrb9O7rxbCaA4lKTIWjDXZxflOcA=="
-            crossorigin=""></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 
@@ -73,6 +69,10 @@ if(!isset($db)) {
                 </table>
             </div>
     </div>
+</div>
+
+<div class = "image_container">
+    <img src="../assets/images/Cliff.jpg" alt="A cliff in the fog">
 </div>
 </body>
 

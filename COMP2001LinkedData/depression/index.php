@@ -28,11 +28,11 @@ if ($depression){
 }
 
 function getSemanticMarkup($response){
-    $semanticResult = '{ "@context" : { "Place" : "http://www.schema.org", "depression" : "http://web.socem.plymouth.ac.uk" }, "Place": [ ';
+    $semanticResult = '{ "@context" : { "Entry" : "http://www.schema.org", "depression" : "http://web.socem.plymouth.ac.uk" }, "Entry": [ ';
 
     foreach ($response as $depression){
         $semanticResult .= '
-        {   "@type" : "Place",
+        {   "@type" : "Entry",
             "depression" : "'.$depression->depression().'",
             "avgTotalDoc" : "'.$depression->avgTotalDoc().'",
             "avgTotalHcp" : "'.$depression->avgTotalHcp().'",
